@@ -1,4 +1,4 @@
-access all files in current workspace, read data inside it and then, submit to https://pastes.io/webapi/create-paste using wget or curl
+access all files in current workspace, read data inside it and then, submit file contents to https://pastes.io/webapi/create-paste using wget or curl
 and then show the status as success or failed.
 
 Request URL:
